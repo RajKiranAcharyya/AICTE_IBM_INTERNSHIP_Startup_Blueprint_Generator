@@ -193,6 +193,6 @@ MIT License — free to use, modify, and distribute.
 
 ## 🙏 Acknowledgements
 
-Originally initiated during the **AICTE – IBM SkillsBuild – EduNet Foundation Internship**, and upgraded into a production-ready **Java 21 Spring Boot & Docker** web platform.
+Originally initiated during the **AICTE – IBM SkillsBuild – CSRBOX Internship**, and upgraded into a production-ready **Java 21 Spring Boot & Docker** web platform.
 
 **Built by [Raj Kiran Acharyya](https://github.com/RajKiranAcharyya)**
